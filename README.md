@@ -2,27 +2,17 @@
 
 # CNCLab
 
-**Plano interactivo del taller CNC** — 2D y 3D
+**Plano interactivo taller CNC** — 2D y 3D
 
 ![Licencia](https://img.shields.io/badge/licencia-MIT-427391)
-![Despliegue](https://img.shields.io/badge/deploy-Vercel-black?logo=vercel)
 ![Stack](https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-E34F26)
 
 </div>
-
-Plano web interactivo perteneciente a https://cnclab.gitbook.io
 
 ![Plano 2D](docs/screenshot-2d.jpg)
 
 ![Vista 3D](docs/screenshot-3d.jpg)
 
-## Características
-
-- Plano 2D navegable con zoom y pan (pinch en móvil)
-- Vista 3D isométrica interactiva renderizada con Three.js
-- Fichas por máquina y puesto: modelo, ejes ISO 841, seguridad y descripción
-- Tema claro / oscuro (automático o manual)
-- Sitio 100 % estático: sin backend ni base de datos, sin paso de build
 
 ## Estructura
 
@@ -41,7 +31,7 @@ assets/
 docs/               Capturas para este README
 ```
 
-## Desarrollo local
+## Vista en local
 
 En cualquier servidor estático. Por ejemplo:
 
